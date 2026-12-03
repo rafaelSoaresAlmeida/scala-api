@@ -1,0 +1,3 @@
+-XX:MaxMetaspaceSize=256m
+-Xmx1G
+-Xss2M

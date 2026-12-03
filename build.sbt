@@ -15,7 +15,10 @@ libraryDependencies += "org.playframework" %% "play-slick-evolutions" % "6.2.0"
 
 libraryDependencies ++= Seq(
   evolutions, // Optional: required if using Play Evolutions
-  "com.h2database" % "h2" % "2.5.252" // Use % Test if only needed for unit tests
+  "com.h2database" % "h2" % "2.5.252", // Use % Test if only needed for unit tests
+  "com.github.dwickern" %% "swagger-play3.0" % "4.0.0",
+  "io.swagger" % "swagger-core" % "1.6.11",
+  "com.fasterxml.jackson.module" %% "jackson-module-scala" % "2.14.2"
 )
 
 PlayKeys.playDefaultPort := 8080
